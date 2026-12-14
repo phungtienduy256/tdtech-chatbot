@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+indexes/
+eval_results/*.json
+data/tdtech.db-journal
+data/tdtech.db
+data/raw/
+data/conversations.jsonl
+data/questions.jsonl

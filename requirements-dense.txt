@@ -1,0 +1,2 @@
+# Tùy chọn: tìm kiếm vector bằng multilingual-e5-small (nặng, tải mô hình ~470 MB lần đầu)
+sentence-transformers>=3.0
